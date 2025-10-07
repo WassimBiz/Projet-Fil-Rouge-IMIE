@@ -1,0 +1,14 @@
+Django
+djangorestframework
+gunicorn
+mysqlclient
+djangorestframework-simplejwt
+python-dotenv
+django-cors-headers
+drf-yasg
+pymongo
+celery
+amqp
+pytest
+requests
+pytest-django
